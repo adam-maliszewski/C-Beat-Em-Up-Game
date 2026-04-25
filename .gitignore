@@ -1,0 +1,14 @@
+.vs/
+Debug/
+Release/
+x64/
+
+gra
+comp
+*.exe
+*.out
+*.o
+
+
+.DS_Store
+.vscode/
